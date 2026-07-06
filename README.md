@@ -54,4 +54,4 @@ I cleaned the raw data, performed exploratory analysis to compare product catego
 3. Install required libraries:
    pip install pandas numpy matplotlib
 4. Open amazon_data_cleaning.ipynb in Jupyter Notebook
-5. Run all cells from top to bottom
+5. Run all cells from top to bottom.
